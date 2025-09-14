@@ -1,0 +1,25 @@
+{
+  "fichero": {
+    "ficha": [
+      {
+        "nombre": "Antonio",
+        "apellido": "Barbero",
+        "direccion": "Calle de Los Andes, 45"
+      },
+      {
+        "nombre": "José Adonay",
+        "apellido": "Gutierrez Dominguez",
+        "direccion": "Avenida Siempre Viva 123, San Salvador",
+        "telefonos": {
+          "telefono": [
+            "7777-8888",
+            "2222-3333"
+          ]
+        },
+        "email": "jose.gutierrez@correo.com",
+        "website": ""
+      }
+    ],
+    "enlace-a-index": "Volver al Inicio"
+  }
+}

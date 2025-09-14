@@ -1,0 +1,61 @@
+/* GD21011-ejemplo1.css - José Adonay Gutierrez Dominguez */
+
+fichero {
+    display: block;
+    background-color: #f0f8ff;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+ficha {
+    display: block;
+    background-color: #ffffff;
+    border: 1px solid #007bff;
+    border-radius: 5px;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+/* Muestra los atributos de la ficha usando CSS */
+ficha::before {
+    content: "Ficha ID: " attr(id) " (Ingreso: " attr(fechaingreso) ")";
+    font-weight: bold;
+    color: #0056b3;
+    display: block;
+    margin-bottom: 10px;
+}
+
+nombre,
+apellido,
+direccion {
+    display: block;
+    margin-left: 10px;
+    color: #333;
+}
+
+nombre::before {
+    content: "Nombre: ";
+    font-weight: bold;
+}
+
+apellido::before {
+    content: "Apellido: ";
+    font-weight: bold;
+}
+
+direccion::before {
+    content: "Dirección: ";
+    font-weight: bold;
+}
+
+enlace-a-index {
+    display: block;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 5px;
+}

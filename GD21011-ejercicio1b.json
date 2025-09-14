@@ -1,0 +1,39 @@
+{
+  "fichero": {
+    "ficha": [
+      {
+        "nombre": "Antonio",
+        "apellido": "Barbero",
+        "direccion": "Calle de Los Andes, 45"
+      },
+      {
+        "nombre": "José Adonay",
+        "apellido": "Gutierrez Dominguez",
+        "direccion": "Avenida Siempre Viva 123, San Salvador",
+        "telefonos": {
+          "telefono": [
+            "7777-8888",
+            "2222-3333"
+          ]
+        },
+        "email": "jose.gutierrez@correo.com",
+        "website": ""
+      },
+      {
+        "nombre": "Ana María",
+        "apellido": "García López",
+        "direccion": "Residencial La Alegría, Pol. B, #10",
+        "telefonos": {
+          "telefono": "6161-5050"
+        },
+        "email": "ana.garcia@correo.net",
+        "documentacion": {
+          "dui": "01234567-8",
+          "isss": 987654321,
+          "afp": "Crecer"
+        }
+      }
+    ],
+    "enlace-a-index": "Volver al Inicio"
+  }
+}

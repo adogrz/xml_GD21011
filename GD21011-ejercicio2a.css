@@ -1,0 +1,51 @@
+/* GD21011-ejercicio2a.css - José Adonay Gutierrez Dominguez */
+
+@import url("GD21011-ejemplo2.css");
+
+/* Estilos para nuevos elementos a nivel de país */
+moneda,
+codigo_telefonico,
+idiomas,
+area_territorial {
+    display: block;
+    padding: 5px 10px;
+    background: #fdfdfe;
+    border-left: 3px solid #ffc107;
+    margin: 5px 0;
+}
+
+moneda::before {
+    content: "Moneda: ";
+    font-weight: bold;
+}
+
+codigo_telefonico::before {
+    content: "Código Tel.: ";
+    font-weight: bold;
+}
+
+area_territorial::before {
+    content: "Superficie: ";
+    font-weight: bold;
+}
+
+area_territorial::after {
+    content: " " attr(unidad);
+}
+
+idiomas {
+    border-left-color: #fd7e14;
+}
+
+idiomas::before {
+    content: "Idiomas:";
+    display: block;
+    font-weight: bold;
+}
+
+oficial,
+autoctono,
+segundo_idioma {
+    display: block;
+    margin-left: 15px;
+}

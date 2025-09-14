@@ -1,0 +1,40 @@
+/* GD21011-ejercicio1b.css - José Adonay Gutierrez Dominguez */
+
+/* Importamos estilos del ejercicio anterior */
+@import url("GD21011-ejercicio1a.css");
+
+/* Estilos para los nuevos elementos de documentación */
+documentacion {
+    display: block;
+    margin-top: 10px;
+    padding: 10px;
+    border-top: 1px dashed #ccc;
+}
+
+dui,
+isss,
+afp {
+    display: block;
+    margin-left: 10px;
+}
+
+documentacion::before {
+    content: "Documentación Personal";
+    font-weight: bold;
+    color: #d9534f;
+}
+
+dui::before {
+    content: "DUI: ";
+    font-weight: bold;
+}
+
+isss::before {
+    content: "ISSS: ";
+    font-weight: bold;
+}
+
+afp::before {
+    content: "AFP: ";
+    font-weight: bold;
+}

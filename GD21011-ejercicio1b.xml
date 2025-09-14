@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet type="text/css" href="GD21011-ejercicio1b.css" ?>
+<fichero>
+  <ficha id="1" fechaingreso="1/11/2012">
+    <nombre>Antonio</nombre>
+    <apellido>Barbero</apellido>
+    <direccion>Calle de Los Andes, 45</direccion>
+  </ficha>
+  <ficha id="2" fechaingreso="14/09/2025">
+    <nombre>José Adonay</nombre>
+    <apellido>Gutierrez Dominguez</apellido>
+    <direccion>Avenida Siempre Viva 123, San Salvador</direccion>
+    <telefonos>
+        <telefono tipo="movil">7777-8888</telefono>
+        <telefono tipo="casa">2222-3333</telefono>
+    </telefonos>
+    <email>jose.gutierrez@correo.com</email>
+    <website url="https://miwebsite.com" />
+  </ficha>
+  <ficha id="3" fechaingreso="10/08/2024">
+    <nombre>Ana María</nombre>
+    <apellido>García López</apellido>
+    <direccion>Residencial La Alegría, Pol. B, #10</direccion>
+    <telefonos>
+        <telefono tipo="movil">6161-5050</telefono>
+    </telefonos>
+    <email>ana.garcia@correo.net</email>
+    <documentacion>
+        <dui>01234567-8</dui>
+        <isss>987654321</isss>
+        <afp nit="1234-567890-123-4">Crecer</afp>
+    </documentacion>
+  </ficha>
+  <enlace-a-index href="index.html">Volver al Inicio</enlace-a-index>
+</fichero>

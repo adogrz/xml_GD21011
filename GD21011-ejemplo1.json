@@ -1,0 +1,10 @@
+{
+  "fichero": {
+    "ficha": {
+      "nombre": "Antonio",
+      "apellido": "Barbero",
+      "direccion": "Calle de Los Andes, 45"
+    },
+    "enlace-a-index": "Volver al Inicio"
+  }
+}

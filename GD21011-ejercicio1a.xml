@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet type="text/css" href="GD21011-ejercicio1a.css" ?>
+<fichero>
+  <ficha id="1" fechaingreso="1/11/2012">
+    <nombre>Antonio</nombre>
+    <apellido>Barbero</apellido>
+    <direccion>Calle de Los Andes, 45</direccion>
+  </ficha>
+  <ficha id="2" fechaingreso="14/09/2025">
+    <nombre>José Adonay</nombre>
+    <apellido>Gutierrez Dominguez</apellido>
+    <direccion>Avenida Siempre Viva 123, San Salvador</direccion>
+    <telefonos>
+        <telefono tipo="movil">7777-8888</telefono>
+        <telefono tipo="casa">2222-3333</telefono>
+    </telefonos>
+    <email>jose.gutierrez@correo.com</email>
+    <website url="https://miwebsite.com" />
+  </ficha>
+  <enlace-a-index href="index.html">Volver al Inicio</enlace-a-index>
+</fichero>

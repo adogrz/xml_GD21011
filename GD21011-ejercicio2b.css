@@ -1,0 +1,22 @@
+/* GD21011-ejercicio2b.css - José Adonay Gutierrez Dominguez */
+
+@import url("GD21011-ejercicio2a.css");
+
+/* Estilo específico para el departamento que usa atributos.
+  Seleccionamos el departamento que tiene el atributo 'cabecera'.
+*/
+departamento[cabecera] {
+    background: #fffbe6;
+    border-color: #ffc107;
+}
+
+/* Mostramos los datos de los atributos para ese departamento específico,
+  ya que no tiene etiquetas internas.
+*/
+departamento[cabecera]::after {
+    content: "Cabecera: " attr(cabecera) " | Población: " attr(habitantes) " | Elevación: " attr(altura);
+    display: block;
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid #eee;
+}

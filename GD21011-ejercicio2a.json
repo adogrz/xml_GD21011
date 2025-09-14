@@ -1,0 +1,25 @@
+{
+    "pais": {
+      "moneda": "Dólar estadounidense (USD)",
+      "codigo_telefonico": 503,
+      "idiomas": {
+        "oficial": "Español",
+        "autoctono": "Nahuat (no oficial)",
+        "segundo_idioma": "Inglés"
+      },
+      "area_territorial": 21041,
+      "departamento": [
+        {
+          "cabecera": "San Salvador",
+          "habitantes": "1,700,000",
+          "altura": "545 MSNM"
+        },
+        {
+          "cabecera": "Santa Ana",
+          "habitantes": "572,000",
+          "altura": "665 MSNM"
+        }
+      ],
+      "enlace-a-index": "Volver al Inicio"
+    }
+  }
